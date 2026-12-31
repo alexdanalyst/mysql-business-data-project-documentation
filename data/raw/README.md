@@ -1,5 +1,8 @@
 # Raw Data
 
-   Place your original, unmodified source data here.
+   [cust_info.csv](https://github.com/user-attachments/files/37048297/cust_info.csv)
+[prd_info.csv](https://github.com/user-attachments/files/37048299/prd_info.csv)[CUST_AZ12.csv](https://github.com/user-attachments/files/37048358/CUST_AZ12.csv)
+[sales_details.csv](https://github.com/user-attachments/files/37048300/sales_details.csv)
 
-   **Never edit files in this folder.** This is your source of truth.
+
+[LOC_A101.csv](https://github.com/user-attachments/files/37048360/LOC_A101.csv)[PX_CAT_G1V2.csv](https://github.com/user-attachments/files/37048361/PX_CAT_G1V2.csv)
